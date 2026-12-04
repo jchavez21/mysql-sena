@@ -15,13 +15,15 @@ SELECT DISTINCT Continent, Region
 FROM world.country
 ORDER BY CAST(continent AS CHAR), Region ASC;
 
--- Ejercicio 8 - Parte D: muestra solo IndepYear, 
+-- Ejercicio 8 - Parte D: muestra solo IndepYear, los 5 más recientes, sin repetir
 -- de los países de Europa con año de independencia registrado.
 SELECT DISTINCT IndepYear
 FROM world.country
 WHERE Continent = 'Europe' AND IndepYear IS NOT NULL
 ORDER BY IndepYear DESC
 LIMIT 5;
+
+
 
 
 
