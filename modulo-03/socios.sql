@@ -3,6 +3,9 @@
 -- Selecciona la base de datos "biblioteca" para que las siguientes instrucciones se ejecuten en ella
 USE biblioteca;
 
+-- Borra la tabla "socios" si ya existe, para poder crearla de nuevo desde cero (se pierden sus datos)
+DROP TABLE IF EXISTS socios;
+
 -- Crea la tabla "socios" con sus columnas y restricciones
 CREATE TABLE socios (
     -- Entero sin signo, obligatorio, se autoincrementa y es la llave primaria
